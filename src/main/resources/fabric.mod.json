@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lumine_leaf_lantern",
+  "version": "${version}",
+  "name": "Lumine Leaf Support",
+  "description": "Allows lanterns and decorative coral to use leaves as support.",
+  "environment": "*",
+  "mixins": [
+    "lumine-leaf-lantern.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  },
+  "authors": [
+    "ari3lYT"
+  ],
+  "license": "MIT",
+  "contact": {
+    "sources": "https://github.com/ari3lYT/lumine-leaf-support",
+    "issues": "https://github.com/ari3lYT/lumine-leaf-support/issues"
+  }
+}
